@@ -137,6 +137,7 @@ Release needs sign-off from security, compliance, UX, brand and claims operation
 | C5 | "No new PII" while showing new claim information | No new session data; templated text only | Claim status may itself count as personal data | Privacy |
 | C6 | Loss adjusters may want access; only existing authentication is allowed | Exclude from first release | Adjusters without accounts cannot be served | Claims operations |
 | C7 | Brand wants the same status names everywhere; emails and contact center are outside this build | Share the mapping with both teams | Consistency is not guaranteed at launch | Brand, claims operations |
+| C8 | `secure-api-review` requires a gateway JWT on every endpoint; the intent allows existing authentication only and this spec assumes the portal session | Confirm whether the portal already uses a gateway JWT | If it does not, the two rules conflict | Security, portal team |
 
 **Other risks**
 
