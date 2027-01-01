@@ -15,5 +15,7 @@ When you create or change an API endpoint:
    actor, action, entity and timestamp.
 4. Data classification: fields tagged pii in the schema must never
    appear in logs or error messages.
+5. Authorization: every endpoint that returns or changes a record checks
+   on the server that the caller may access that record.
 
 Run scripts/check-endpoints.sh and include its output in your summary.
